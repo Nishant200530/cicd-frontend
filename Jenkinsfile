@@ -17,7 +17,7 @@ pipeline {
                 echo 'Deploying...'
                 sh '''
                sudo cp -r dist/* /var/www/html/
-                systemctl restart nginx
+               sudo systemctl restart nginx
                 '''
             }
         }
